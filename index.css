@@ -1,0 +1,31 @@
+body {
+  display: flex;
+  justify-content: center;   
+  align-items: center;       
+  height: 100vh;             
+  margin: 0;                
+  text-align: center;
+  /* background-color: rgb(60,60,60); */
+}
+
+#death_screen {
+  position: absolute;
+  display: none;
+  font-size: 100px;
+  margin-bottom: 400px
+}
+
+#restart_instructions {
+  position: absolute;
+  display: none;
+  font-size: 20px;
+  margin-bottom: 150px
+}
+
+#score {
+  position: absolute;
+  display: block;
+  font-size: 100px;
+  margin-bottom: 400px;
+  margin-top: 100px;
+}
